@@ -31,12 +31,14 @@ const Reporters = () => {
   const reporters = [
     { id: "25003", name: "K. Satyam", area: "Srikakulam District", contact: "+91 9440485370" },
     { id: "25004", name: "B. Laxman Rao", area: "Visakhapatnam District", contact: "+91 9346139329" },
-    { id: "25005", name: "H. Shyamlarao", area: "Palakonda Mandalam Srikakulam", contact: "+91 9110352061" },
+    { id: "25005", name: "H. Shyamlarao", area: "Palakonda Mandalam Parvthipuram Manyam District", contact: "+91 9110352061" },
     { id: "25006", name: "P. Jagadeesh", area: "Gajuwaka Visakhapatnam", contact: "+91 8500231958" },
     { id: "25007", name: "H. Lachumayya", area: "Vizianagaram District", contact: "+91 782699452" },
     { id: "25008", name: "P. Sunil", area: "Anakapalli District", contact: "+91 9003210708" },
     { id: "25009", name: "H. Harsha", area: "Vijayawada District", contact: "+91 8523894251" },
     { id: "25010", name: "S. Bhaskhar", area: "Sarubujjili", contact: "+91 8523894251" },
+    { id: "25011", name: "M. Prnay Kumar", area: "Srikakulam District Urban", contact: "+91 9133159840" },
+    { id: "25012", name: "Sourik. Samanta", area: "Visakhapatnam District Urban", contact: "+91 7659822177" },
   ];
 
   const handleCardClick = (person) => setSelectedPerson(person);
