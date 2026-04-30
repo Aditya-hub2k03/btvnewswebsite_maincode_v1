@@ -2,7 +2,7 @@ import React from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap/dist/js/bootstrap.bundle.min.js"; // <-- REQUIRED for toggler, collapse, etc.
 
-import { Link, NavLink } from "react-router-dom";
+import {Link, NavLink} from "react-router-dom";
 import Newslogo from "../Images/Newslogo.svg";
 
 const Header = () => {
@@ -42,43 +42,75 @@ const Header = () => {
         <div className="collapse navbar-collapse mt-3 mt-lg-0" id="navbarNav">
           <ul className="navbar-nav ms-auto fw-semibold text-uppercase nav-list d-flex gap-3">
             <li className="nav-item">
-              <NavLink to="/" className="nav-link d-flex align-items-center gap-2">
+              <NavLink
+                to="/"
+                className="nav-link d-flex align-items-center gap-2"
+              >
                 <i className="bi bi-house-door"></i>Home
               </NavLink>
             </li>
             <li className="nav-item">
-              <NavLink to="/news" className="nav-link d-flex align-items-center gap-2">
+              <NavLink
+                to="/news"
+                className="nav-link d-flex align-items-center gap-2"
+              >
                 <i className="bi bi-broadcast"></i>News
               </NavLink>
             </li>
             <li className="nav-item">
-              <NavLink to="/tech" className="nav-link d-flex align-items-center gap-2">
+              <NavLink
+                to="/tech"
+                className="nav-link d-flex align-items-center gap-2"
+              >
                 <i className="bi bi-cpu"></i>Tech
               </NavLink>
             </li>
             <li className="nav-item">
-              <NavLink to="/jobs" className="nav-link d-flex align-items-center gap-2">
+              <NavLink
+                to="/jobs"
+                className="nav-link d-flex align-items-center gap-2"
+              >
                 <i className="bi bi-briefcase"></i>Jobs
               </NavLink>
             </li>
             <li className="nav-item">
-              <NavLink to="/sports" className="nav-link d-flex align-items-center gap-2">
+              <NavLink
+                to="/sports"
+                className="nav-link d-flex align-items-center gap-2"
+              >
                 <i className="bi bi-trophy"></i>Sports
               </NavLink>
             </li>
             <li className="nav-item">
-              <NavLink to="/entertainment" className="nav-link d-flex align-items-center gap-2">
+              <NavLink
+                to="/entertainment"
+                className="nav-link d-flex align-items-center gap-2"
+              >
                 <i className="bi bi-film"></i>Entertainment
               </NavLink>
             </li>
             <li className="nav-item">
-              <NavLink to="/contact" className="nav-link d-flex align-items-center gap-2">
+              <NavLink
+                to="/contact"
+                className="nav-link d-flex align-items-center gap-2"
+              >
                 <i className="bi bi-envelope"></i>Contact
               </NavLink>
             </li>
             <li className="nav-item">
-              <NavLink to="/reporters" className="nav-link d-flex align-items-center gap-2">
+              <NavLink
+                to="/reporters"
+                className="nav-link d-flex align-items-center gap-2"
+              >
                 <i className="bi bi-people"></i>Reporters
+              </NavLink>
+            </li>
+            <li className="nav-item">
+              <NavLink
+                to="/reporters"
+                className="nav-link d-flex align-items-center gap-2"
+              >
+                <i className="bi bi-people"></i>Login/SignUp
               </NavLink>
             </li>
           </ul>
@@ -92,21 +124,21 @@ const Header = () => {
         }
 
         .news-logo {
-          width: 70px;
-          height: auto;
+          width: 150px;
+          height: 150px;
           object-fit: contain;
         }
 
         .site-title {
           font-family: "Playfair Display", serif;
-          font-size: 2.1rem;
+          font-size: 1rem;
           color: #ffffff;
-          letter-spacing: 2px;
+          letter-spacing: 1px;
         }
 
         .site-subtitle {
           font-family: "Open Sans", sans-serif;
-          font-size: 0.9rem;
+          font-size: 0.6rem;
           color: #d0d0d0;
           letter-spacing: 1px;
         }
